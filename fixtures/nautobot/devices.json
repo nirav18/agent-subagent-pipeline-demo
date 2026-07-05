@@ -1,0 +1,122 @@
+{
+  "results": [
+    {
+      "name": "cor-east-2b",
+      "device_role": "core-switch",
+      "device_type": "Cisco Nexus 9508",
+      "site": "DC-EAST-2",
+      "status": "active",
+      "primary_ip": "10.20.1.2",
+      "serial": "FDO24110ABC",
+      "software_version": "NX-OS 10.2(5)",
+      "rack": "R14",
+      "maintenance_contract": "SmartNet-Gold",
+      "environment": "production",
+      "zone": "core",
+      "location": "DC-EAST-2 / Row R14",
+      "network_group": "east-core",
+      "code": "USE2-COR",
+      "fabric": "east-2-fabric-a",
+      "class": "tier-0-core",
+      "role": "core-switch",
+      "config_context": {
+        "profile": "core-switch-base",
+        "ntp_group": "east",
+        "syslog": "siem-east"
+      }
+    },
+    {
+      "name": "dst-east-2a",
+      "device_role": "distribution-switch",
+      "device_type": "Cisco Nexus 93180YC",
+      "site": "DC-EAST-2",
+      "status": "active",
+      "primary_ip": "10.20.1.10",
+      "serial": "FDO23980XYZ",
+      "software_version": "NX-OS 10.2(5)",
+      "rack": "R14",
+      "environment": "production",
+      "zone": "distribution",
+      "location": "DC-EAST-2 / Row R14",
+      "network_group": "east-distribution",
+      "code": "USE2-DST",
+      "fabric": "east-2-fabric-a",
+      "class": "tier-1-dist",
+      "role": "distribution-switch",
+      "config_context": {
+        "profile": "dist-switch-base",
+        "ntp_group": "east",
+        "syslog": "siem-east"
+      }
+    },
+    {
+      "name": "lb-east-2a",
+      "device_role": "load-balancer",
+      "device_type": "F5 BIG-IP i5800",
+      "site": "DC-EAST-2",
+      "status": "active",
+      "primary_ip": "10.20.2.5",
+      "serial": "f5-2a-0091",
+      "software_version": "TMOS 17.1.1",
+      "environment": "production",
+      "zone": "application",
+      "location": "DC-EAST-2 / Row R16",
+      "network_group": "east-app",
+      "code": "USE2-LB",
+      "fabric": "east-2-fabric-b",
+      "class": "tier-2-service",
+      "role": "load-balancer",
+      "config_context": {
+        "profile": "lb-base",
+        "ntp_group": "east",
+        "syslog": "siem-east"
+      }
+    },
+    {
+      "name": "fw-east-01",
+      "device_role": "firewall",
+      "device_type": "Palo Alto PA-5450",
+      "site": "DC-EAST-2",
+      "status": "active",
+      "primary_ip": "10.20.0.11",
+      "serial": "PA5450-0011",
+      "software_version": "PAN-OS 11.1.2",
+      "environment": "production",
+      "zone": "perimeter",
+      "location": "DC-EAST-2 / Row R10",
+      "network_group": "east-security",
+      "code": "USE2-FW",
+      "fabric": "east-2-edge",
+      "class": "tier-1-security",
+      "role": "firewall",
+      "config_context": {
+        "profile": "fw-base",
+        "ntp_group": "east",
+        "syslog": "siem-east"
+      }
+    },
+    {
+      "name": "fw-east-02",
+      "device_role": "firewall",
+      "device_type": "Palo Alto PA-5450",
+      "site": "DC-EAST-2",
+      "status": "active",
+      "primary_ip": "10.20.0.12",
+      "serial": "PA5450-0012",
+      "software_version": "PAN-OS 11.1.2",
+      "environment": "production",
+      "zone": "perimeter",
+      "location": "DC-EAST-2 / Row R10",
+      "network_group": "east-security",
+      "code": "USE2-FW",
+      "fabric": "east-2-edge",
+      "class": "tier-1-security",
+      "role": "firewall",
+      "config_context": {
+        "profile": "fw-base",
+        "ntp_group": "east",
+        "syslog": "siem-east"
+      }
+    }
+  ]
+}

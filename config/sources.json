@@ -1,0 +1,35 @@
+{
+  "_comment": "Per-system API endpoints. Secrets (tokens) come from env vars, never stored here. See netanalyst.example.env.",
+  "sources": {
+    "netauto": {
+      "base_url": "https://netauto.corp.example.net/api/v2",
+      "token_env": "NETAUTO_TOKEN",
+      "verify_tls": true
+    },
+    "nautobot": {
+      "base_url": "https://nautobot.corp.example.net/api",
+      "token_env": "NAUTOBOT_TOKEN",
+      "verify_tls": true
+    },
+    "nnmi": {
+      "base_url": "https://nnmi.corp.example.net/nnm/api/v1",
+      "token_env": "NNMI_TOKEN",
+      "verify_tls": true
+    },
+    "infovista": {
+      "base_url": "https://infovista.corp.example.net/vportal/api",
+      "token_env": "INFOVISTA_TOKEN",
+      "verify_tls": true
+    },
+    "extrahop": {
+      "base_url": "https://extrahop.corp.example.net/api/v1",
+      "token_env": "EXTRAHOP_TOKEN",
+      "verify_tls": true
+    },
+    "remedy": {
+      "base_url": "https://remedy.corp.example.net/api/arsys/v1",
+      "token_env": "REMEDY_TOKEN",
+      "verify_tls": true
+    }
+  }
+}

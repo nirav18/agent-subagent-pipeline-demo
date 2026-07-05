@@ -1,0 +1,31 @@
+{
+  "application_id": "APP-4821",
+  "window": "2026-07-04T07:00:00Z/2026-07-04T09:00:00Z",
+  "flows": [
+    {
+      "name": "internet -> lb-east-2a (443)",
+      "tcp_retransmit_rate_pct_baseline": 0.3,
+      "tcp_retransmit_rate_pct_peak": 14.7,
+      "rtt_ms_baseline": 22,
+      "rtt_ms_peak": 410,
+      "drops_baseline_pps": 0,
+      "drops_peak_pps": 920,
+      "peak_time": "2026-07-04T08:17:30Z"
+    },
+    {
+      "name": "lb-east-2a -> pay-app-2a0x (8443)",
+      "tcp_retransmit_rate_pct_baseline": 0.1,
+      "tcp_retransmit_rate_pct_peak": 9.2,
+      "rtt_ms_baseline": 3,
+      "rtt_ms_peak": 88,
+      "drops_baseline_pps": 0,
+      "drops_peak_pps": 310,
+      "peak_time": "2026-07-04T08:18:00Z"
+    }
+  ],
+  "l7": {
+    "http_5xx_rate_pct_baseline": 0.2,
+    "http_5xx_rate_pct_peak": 31.5,
+    "peak_time": "2026-07-04T08:19:00Z"
+  }
+}

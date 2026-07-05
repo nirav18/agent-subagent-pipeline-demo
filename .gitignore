@@ -1,0 +1,13 @@
+# Runtime artifacts (raw telemetry payloads dumped by collectors)
+artifacts/*
+!artifacts/.gitkeep
+
+# Secrets
+.env
+config/netanalyst.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

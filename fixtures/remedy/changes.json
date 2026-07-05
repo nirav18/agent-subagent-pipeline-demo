@@ -1,0 +1,42 @@
+{
+  "changes": [
+    {
+      "crq": "CRQ-10574",
+      "summary": "NX-OS firmware upgrade 10.2(5) -> 10.3(2) on cor-east-2b",
+      "type": "normal",
+      "risk": "medium",
+      "status": "Implemented",
+      "affected_ci": ["cor-east-2b"],
+      "datacenter": "DC-EAST-2",
+      "scheduled_start": "2026-07-04T08:00:00Z",
+      "scheduled_end": "2026-07-04T09:00:00Z",
+      "actual_start": "2026-07-04T08:12:00Z",
+      "implementer": "network-ops",
+      "backout_plan": "Reload prior image 10.2(5) from bootflash"
+    },
+    {
+      "crq": "CRQ-10402",
+      "summary": "Firewall policy update for partner VPN on fw-east-01",
+      "type": "standard",
+      "risk": "low",
+      "status": "Implemented",
+      "affected_ci": ["fw-east-01"],
+      "datacenter": "DC-EAST-2",
+      "scheduled_start": "2026-07-03T22:00:00Z",
+      "scheduled_end": "2026-07-03T22:30:00Z",
+      "actual_start": "2026-07-03T22:03:00Z",
+      "implementer": "security-ops"
+    },
+    {
+      "crq": "CRQ-10588",
+      "summary": "Storage array cabling in DC-WEST-1 (unrelated site)",
+      "type": "normal",
+      "risk": "low",
+      "status": "Scheduled",
+      "affected_ci": ["san-west-1a"],
+      "datacenter": "DC-WEST-1",
+      "scheduled_start": "2026-07-05T02:00:00Z",
+      "scheduled_end": "2026-07-05T04:00:00Z"
+    }
+  ]
+}

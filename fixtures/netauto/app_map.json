@@ -1,0 +1,27 @@
+{
+  "application_id": "APP-4821",
+  "name": "Payments-Gateway",
+  "criticality": "tier-1",
+  "datacenter": "DC-EAST-2",
+  "firewalls": [
+    { "name": "fw-east-01", "mgmt_ip": "10.20.0.11", "zone": "dmz-edge" },
+    { "name": "fw-east-02", "mgmt_ip": "10.20.0.12", "zone": "dmz-edge" }
+  ],
+  "devices": [
+    { "name": "cor-east-2b", "role": "core-switch", "mgmt_ip": "10.20.1.2" },
+    { "name": "dst-east-2a", "role": "distribution-switch", "mgmt_ip": "10.20.1.10" },
+    { "name": "lb-east-2a", "role": "load-balancer", "mgmt_ip": "10.20.2.5" }
+  ],
+  "app_servers": [
+    { "name": "pay-app-2a01", "ip": "10.20.30.21" },
+    { "name": "pay-app-2a02", "ip": "10.20.30.22" }
+  ],
+  "traffic_path": [
+    "internet",
+    "fw-east-01",
+    "cor-east-2b",
+    "dst-east-2a",
+    "lb-east-2a",
+    "pay-app-2a0x"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "incidents": [
+    {
+      "id": "NNMI-887301",
+      "severity": "critical",
+      "category": "fault",
+      "node": "cor-east-2b",
+      "interface": "Ethernet1/17",
+      "message": "InterfaceDown / link flapping detected (12 transitions in 4 min)",
+      "first_seen": "2026-07-04T08:16:20Z",
+      "last_seen": "2026-07-04T08:41:05Z",
+      "state": "open"
+    },
+    {
+      "id": "NNMI-887305",
+      "severity": "major",
+      "category": "fault",
+      "node": "cor-east-2b",
+      "interface": "",
+      "message": "Node restarted (sysUpTime reset) - control plane reload",
+      "first_seen": "2026-07-04T08:15:02Z",
+      "last_seen": "2026-07-04T08:15:02Z",
+      "state": "open"
+    },
+    {
+      "id": "NNMI-887340",
+      "severity": "warning",
+      "category": "fault",
+      "node": "dst-east-2a",
+      "interface": "Ethernet1/3",
+      "message": "OSPF neighbor down (adjacency to cor-east-2b lost)",
+      "first_seen": "2026-07-04T08:16:44Z",
+      "last_seen": "2026-07-04T08:38:10Z",
+      "state": "open"
+    },
+    {
+      "id": "NNMI-886002",
+      "severity": "warning",
+      "category": "fault",
+      "node": "lb-east-2a",
+      "interface": "",
+      "message": "Pool member pay-app-2a02 marked down by health monitor",
+      "first_seen": "2026-07-04T08:18:11Z",
+      "last_seen": "2026-07-04T08:35:00Z",
+      "state": "open"
+    }
+  ]
+}

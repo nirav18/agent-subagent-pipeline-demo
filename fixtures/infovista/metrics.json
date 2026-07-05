@@ -1,0 +1,47 @@
+{
+  "window": "2026-07-04T07:00:00Z/2026-07-04T09:00:00Z",
+  "series": [
+    {
+      "device": "cor-east-2b",
+      "metric": "cpu_utilization_pct",
+      "baseline_avg": 22,
+      "peak": 96,
+      "peak_time": "2026-07-04T08:15:40Z",
+      "unit": "percent"
+    },
+    {
+      "device": "cor-east-2b",
+      "metric": "interface_Ethernet1/17_output_discards_pps",
+      "baseline_avg": 0,
+      "peak": 1840,
+      "peak_time": "2026-07-04T08:17:00Z",
+      "unit": "packets_per_sec"
+    },
+    {
+      "device": "cor-east-2b",
+      "metric": "interface_Ethernet1/17_utilization_pct",
+      "baseline_avg": 34,
+      "peak": 12,
+      "peak_time": "2026-07-04T08:20:00Z",
+      "note": "utilization collapsed during flap",
+      "unit": "percent"
+    },
+    {
+      "device": "dst-east-2a",
+      "metric": "cpu_utilization_pct",
+      "baseline_avg": 18,
+      "peak": 41,
+      "peak_time": "2026-07-04T08:17:10Z",
+      "unit": "percent"
+    },
+    {
+      "device": "lb-east-2a",
+      "metric": "active_connections",
+      "baseline_avg": 5400,
+      "peak": 1200,
+      "peak_time": "2026-07-04T08:22:00Z",
+      "note": "connection count dropped ~78% during event",
+      "unit": "connections"
+    }
+  ]
+}
